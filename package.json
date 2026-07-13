@@ -3,9 +3,9 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "concurrently \"pnpm --filter api dev\" \"pnpm --filter web dev:fast\"",
-    "build": "pnpm -r build",
-    "lint": "echo 'ESLint not configured — install after Phase 2 completion'",
+    "dev": "node init && concurrently \"pnpm --filter api dev\" \"pnpm --filter web dev:fast\"",
+    "build": "node init && pnpm -r build",
+    "lint": "echo 'ESLint not configured \u2014 install after Phase 2 completion'",
     "typecheck": "pnpm -r typecheck",
     "test": "pnpm -r test",
     "db:migrate": "pnpm --filter api db:migrate",

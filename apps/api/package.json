@@ -7,9 +7,9 @@
     "schema": "prisma/schema"
   },
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "tsc",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/index.js",
     "typecheck": "tsc --noEmit",
     "lint": "echo 'ESLint not configured'",
     "test": "vitest run",
